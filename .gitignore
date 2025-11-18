@@ -1,0 +1,20 @@
+node_modules/
+# Python virtual environments
+.venv/
+
+# Android build outputs
+app/android/app/build/
+app/android/.gradle/
+
+# iOS Pods and build outputs
+app/ios/Pods/
+app/ios/build/
+
+# Rasa model artifacts (large)
+attendance-bot/models/
+
+# Archives and large binaries
+*.tar.gz
+
+# Logs and caches
+*.log
