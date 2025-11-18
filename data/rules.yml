@@ -1,0 +1,38 @@
+version: "3.1"
+
+rules:
+- rule: Say goodbye anytime the user says goodbye
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- rule: Respond to bot challenge
+  steps:
+  - intent: bot_challenge
+  - action: utter_iamabot
+
+- rule: Respond to greeting
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- rule: Handle attendance query with both entities
+  steps:
+  - intent: attendance_query
+    entities:
+    - student_name
+    - class_name
+  - action: action_fetch_attendance
+
+- rule: Handle attendance query with only student name
+  steps:
+  - intent: attendance_query
+    entities:
+    - student_name
+  - action: action_fetch_attendance
+
+- rule: Ask for student name if missing
+  steps:
+  - intent: attendance_query
+    entities: []
+  - action: utter_ask_student_name

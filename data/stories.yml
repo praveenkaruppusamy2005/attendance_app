@@ -1,0 +1,48 @@
+version: "3.1"
+
+stories:
+- story: Happy path
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: attendance_query
+    entities:
+    - student_name: "Praveen"
+    - class_name: "Mathematics"
+  - action: action_fetch_attendance
+  - intent: affirm
+  - action: utter_happy
+
+- story: Unhappy path
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: mood_unhappy
+  - action: utter_cheer_up
+  - intent: deny
+  - action: utter_goodbye
+
+- story: Attendance query with student name only
+  steps:
+  - intent: attendance_query
+    entities:
+    - student_name: "Praveen Karuppusamy"
+  - action: action_fetch_attendance
+
+- story: Attendance query with class only
+  steps:
+  - intent: attendance_query
+    entities:
+    - class_name: "Class 10A"
+  - action: utter_ask_student_name
+  - intent: attendance_query
+    entities:
+    - student_name: "Praveen"
+  - action: action_fetch_attendance
+
+- story: Bot challenge
+  steps:
+  - intent: bot_challenge
+  - action: utter_iamabot
+  - intent: affirm
+  - action: utter_happy

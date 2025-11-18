@@ -1,0 +1,50 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - affirm
+  - deny
+  - mood_great
+  - mood_unhappy
+  - bot_challenge
+  - attendance_query
+
+entities:
+  - student_name
+  - class_name
+
+slots:
+  student_name:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: student_name
+  class_name:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: class_name
+
+responses:
+  utter_greet:
+    - text: "Hello! I can help you with attendance information. How can I assist you today?"
+  utter_goodbye:
+    - text: "Goodbye! Have a great day."
+  utter_default:
+    - text: "I'm sorry, I didn't understand that. Could you please rephrase?"
+  utter_iamabot:
+    - text: "I am an attendance bot here to help you with student attendance records."
+  utter_happy:
+    - text: "That's great to hear! 😊"
+  utter_cheer_up:
+    - text: "Cheer up! Everything will be fine. 😄"
+  utter_did_that_help:
+    - text: "Did that help you?"
+  utter_ask_student_name:
+    - text: "Which student's attendance would you like to check?"
+  utter_ask_class_name:
+    - text: "For which class would you like to see the attendance?"
+
+actions:
+  - action_fetch_attendance

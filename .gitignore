@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.env
+.env.*
+.venv/
+venv/
+ENV/
+env/
+rasaenv/
+
+# Rasa
+.rasa/
+models/
+results/
+logs/
+
+# Cache and temporary files
+.cache/
+*.log
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Test artifacts
+.coverage
+.pytest_cache/
+
+# Archives (avoid pushing large artifacts)
+*.tar.gz

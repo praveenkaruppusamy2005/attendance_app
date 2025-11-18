@@ -1,0 +1,99 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - hey there
+    - hi there
+    - greetings
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you later
+    - good night
+    - see ya
+    - farewell
+    - catch you later
+
+- intent: affirm
+  examples: |
+    - yes
+    - indeed
+    - of course
+    - that's right
+    - correct
+    - absolutely
+    - sure
+    - definitely
+
+- intent: deny
+  examples: |
+    - no
+    - never
+    - not really
+    - nope
+    - negative
+    - not at all
+    - I don't think so
+
+- intent: mood_great
+  examples: |
+    - great
+    - wonderful
+    - amazing
+    - fantastic
+    - excellent
+    - perfect
+    - awesome
+    - I'm doing great
+
+- intent: mood_unhappy
+  examples: |
+    - sad
+    - unhappy
+    - disappointed
+    - not good
+    - terrible
+    - awful
+    - horrible
+    - I'm feeling down
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot?
+    - am I talking to a bot?
+    - are you human?
+    - is this a robot?
+    - are you artificial intelligence?
+    - are you a chatbot?
+
+- intent: attendance_query
+  examples: |
+    - What is the attendance of [Praveen](student_name)?
+    - Show me attendance for [Praveen Karuppusamy](student_name)
+    - [Praveen Karuppusamy M](student_name) attendance
+    - How many classes has [Praveen](student_name) attended?
+    - What's [Praveen](student_name)'s attendance percentage?
+    - Show [Praveen](student_name)'s attendance record
+    - Attendance of [Praveen](student_name) in [Mathematics](class_name)
+    - [Praveen](student_name) attendance in [Class 10A](class_name)
+    - How many days was [Praveen Karuppusamy](student_name) present?
+    - What is the attendance status of [Praveen](student_name)?
+    - Check attendance for [Praveen](student_name) in [Science](class_name)
+    - [Praveen](student_name) class attendance
+    - Tell me about [Praveen](student_name)'s attendance
+    - [Praveen Karuppusamy](student_name) present days
+    - How often does [Praveen](student_name) attend classes?
+    - [Praveen](student_name) attendance details
+    - Get attendance for [Praveen](student_name)
+    - [Praveen](student_name) student attendance
+    - View [Praveen Karuppusamy M](student_name) attendance records
+    - [Praveen](student_name) in [Math](class_name) attendance
